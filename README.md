@@ -1,6 +1,6 @@
 # Introduction to AI: Lab Solutions
 
-Notebook solutions for the Introduction to AI course labs, plus the final-revision question banks for the course.
+Notebook solutions for the Introduction to AI course labs: intelligent agents, then uninformed search (BFS and DFS) with step-by-step visualisations.
 
 ## Layout
 
@@ -10,7 +10,6 @@ Notebook solutions for the Introduction to AI course labs, plus the final-revisi
 | `labs/lab-02-bfs-tree-and-graph.ipynb` | Lab 2: Breadth-First Search on a tree and on a graph |
 | `labs/lab-02-dfs-tree-and-graph.ipynb` | Lab 2: Depth-First Search on a tree and on a graph |
 | `labs/README.md` | Lab 2 in detail: the result of every run and how the code is written |
-| `question-banks/` | Final-revision question banks, one PDF per lecture |
 | `requirements.txt` | Packages the notebooks need |
 | `LICENSE` | MIT |
 
@@ -36,20 +35,6 @@ The DFS notebook opens with a short Python data-structures primer (list, stack, 
 The animation colours are the same in both notebooks: orange is the node being visited, green already visited, yellow waiting in the queue or stack, grey not seen yet, and red is the final path.
 
 The paths, visit orders and node counts for every run, plus how each algorithm is written: [`labs/README.md`](labs/README.md).
-
-## Question banks
-
-Final-revision banks, one PDF per lecture. Each one opens with a short summary of the lecture, then 15 to 17 multiple-choice questions and 5 essay questions with model answers. They are written in Arabic with the technical terms in English. Lectures 5 and 9 are not included.
-
-| File | Lecture |
-|---|---|
-| `question-banks/lecture-01-question-bank.pdf` | Introduction to AI and intelligent agents |
-| `question-banks/lecture-02-question-bank.pdf` | Uninformed search |
-| `question-banks/lecture-03-question-bank.pdf` | Informed (heuristic) search |
-| `question-banks/lecture-04-question-bank.pdf` | Adversarial search (games) |
-| `question-banks/lecture-06-question-bank.pdf` | Local search and genetic algorithms |
-| `question-banks/lecture-07-question-bank.pdf` | Knowledge-based agents (propositional logic) |
-| `question-banks/lecture-08-question-bank.pdf` | Learning agents (ML, kNN and evaluation) |
 
 ## Requirements
 
